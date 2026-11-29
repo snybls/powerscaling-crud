@@ -1,0 +1,16 @@
+LINKS PARA ENTREGAR
+
+Frontend - URL da Vercel:
+https://SEU-FRONTEND.vercel.app
+
+GitHub - Frontend:
+https://github.com/SEU-USUARIO/SEU-REPO/tree/main/frontend
+
+Backend - URL da Vercel:
+https://SEU-BACKEND.vercel.app
+
+GitHub - Backend:
+https://github.com/SEU-USUARIO/SEU-REPO/tree/main/backend
+
+Banco de Dados - Project URL:
+https://hzpfpgfqagrgmzkddomn.supabase.co
