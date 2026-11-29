@@ -3,7 +3,8 @@ import cors from 'cors';
 import { createClient } from '@supabase/supabase-js';
 
 const app = express();
-app.use(cors({ origin: process.env.FRONTEND_URL ? [process.env.FRONTEND_URL, 'http://localhost:5173'] : true }));
+// O catálogo é público e sem login; libera chamadas do frontend hospedado e do localhost.
+app.use(cors());
 app.use(express.json({ limit: '40kb' }));
 
 const key = process.env.SUPABASE_PUBLISHABLE_KEY || process.env.SUPABASE_ANON_KEY;
