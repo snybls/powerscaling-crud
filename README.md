@@ -14,6 +14,8 @@ Cole e execute `backend/supabase/schema.sql` no SQL Editor do projeto Supabase. 
 
 O catálogo não exige login. A chave `publishable`/`anon` pode ser usada no backend com as políticas deste schema; nunca coloque uma `service_role` key no frontend ou no repositório.
 
+Para associar um GIF a uma habilidade, edite a ficha e use uma linha no formato `nome | explicação | URL do GIF`. O nome da habilidade vira um link para abrir o GIF em outra aba. A coluna `ability_gifs` é criada pelo schema acima; rode o SQL novamente para aplicar essa migração em um banco já existente.
+
 ## Rodar localmente
 
 Abra dois terminais:

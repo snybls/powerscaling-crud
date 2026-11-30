@@ -12,12 +12,14 @@ create table if not exists public.characters (
   intelligence text not null default '',
   abilities text[] not null default '{}',
   ability_descriptions jsonb not null default '{}'::jsonb,
+  ability_gifs jsonb not null default '{}'::jsonb,
   description text not null default '',
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );
 
 alter table public.characters add column if not exists ability_descriptions jsonb not null default '{}'::jsonb;
+alter table public.characters add column if not exists ability_gifs jsonb not null default '{}'::jsonb;
 alter table public.characters alter column image_url drop not null, alter column image_url set default '';
 alter table public.characters alter column verse drop not null, alter column verse set default '';
 alter table public.characters drop constraint if exists characters_verse_check;
